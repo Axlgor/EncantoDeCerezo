@@ -1,5 +1,5 @@
 body {
-  background-image: url(/img/ui/FondoTotal.jpg);
+  background-image: /img/ui/FondoTotal.jpg;
   background-size: cover;
   background-position: center;
   background-repeat: repeat-x;
