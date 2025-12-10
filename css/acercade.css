@@ -1,0 +1,95 @@
+.hero {
+  background-color: rgba(255, 230, 255, 0.747);
+  border-radius: 12px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+}
+
+.brand-mark {
+  color: #fca1d0;
+  font-weight: 700;
+  background-color: rgb(255, 236, 252);
+  width: 30%;
+  margin-bottom: 30px;
+  padding: 5px;
+  border-radius: 20px;
+  border: solid 2px rgb(253, 176, 227);
+  font-family: cursive;
+}
+
+.valores {
+  background-color: rgba(255, 230, 255, 0.747);
+}
+
+.valores h2 {
+  margin: 25px;
+  text-align: center;
+  color: #fca1d0;
+  font-family: cursive;
+  font-weight: bold 400;
+  font-size: xx-large;
+}
+
+.parrafos-valores {
+  margin: 5px;
+  justify-content: space-between;
+}
+.parrafos-valores div {
+  margin-bottom: 15px;
+}
+
+.camino {
+  background-color: rgba(255, 230, 255, 0.747);
+}
+
+.camino h2 {
+  margin: 25px;
+  text-align: center;
+  color: #fca1d0;
+  font-family: cursive;
+  font-weight: bold 400;
+  font-size: xx-large;
+}
+
+.camino div {
+  margin: 20px;
+
+  background-color: rgba(255, 255, 255, 0.623);
+}
+
+.creador {
+  background-color: rgba(255, 230, 255, 0.747);
+}
+
+.creador h2 {
+  margin: 25px;
+  text-align: center;
+  color: #fca1d0;
+  font-family: cursive;
+  font-weight: bold 400;
+  font-size: xx-large;
+}
+
+.value-badge {
+  background: #fff6fb;
+  border: 1px solid rgba(0, 0, 0, 0.04);
+  border-radius: 12px;
+  padding: 1rem;
+}
+
+.team-photo {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* pequeñas mejoras responsive */
+@media (max-width: 575.98px) {
+  .hero {
+    padding: 1.25rem;
+  }
+  .team-photo {
+    height: 180px;
+  }
+}

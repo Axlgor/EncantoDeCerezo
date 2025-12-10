@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Acerca de - Encanto de Cerezo</title>
+
+    <!-- Bootstrap local -->
+    <link rel="stylesheet" href="assets/libs/bootstrap/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/default.css" />
+    <link rel="stylesheet" href="css/acercade.css" />
+  </head>
+
+  <body>
+    <div class="container mt-5">
+      <!-- NAVBAR  -->
+      <nav
+        class="navbar navbar-expand-lg navbar-light"
+        style="background-color: #f4d2f7"
+      >
+        <div class="container-fluid">
+          <a
+            class="navbar-brand"
+            style="
+              color: #fca1d0;
+              font-weight: bold;
+              font-family: cursive;
+              text-align: center;
+            "
+            href="index.html"
+            >Encanto de Cerezo <br />
+            S & A</a
+          >
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="index.html"
+                  >Inicio</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="catalogo.html">Productos</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle"
+                  href="#"
+                  id="navbarDropdown"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  Contacto
+                </a>
+                <ul
+                  class="dropdown-menu"
+                  aria-labelledby="navbarDropdown"
+                  style="background-color: #f4d2f7"
+                >
+                  <li>
+                    <a class="dropdown-item" href="contacto.html">Email</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="ubicacion.html">Ubicación</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="acercade.html">Acerca de</a>
+              </li>
+            </ul>
+            <a href="#">
+              <img
+                class="d-none d-xl-block icon"
+                onclick="link('w')"
+                src="icons/whatsapp.svg"
+                width="20"
+                alt="WhatsApp"
+              />
+            </a>
+            <a href="#">
+              <img
+                class="d-none d-xl-block icon"
+                onclick="link('i')"
+                src="icons/instagram.svg"
+                width="20"
+                alt="instagram"
+              />
+            </a>
+            <a href="contacto.html">
+              <img
+                class="d-none d-xl-block icon"
+                src="icons/envelope.svg"
+                width="20"
+                alt="envelope"
+              />
+            </a>
+            <a href="#">
+              <img
+                class="d-none d-xl-block icon"
+                onclick="link('t')"
+                src="icons/tiktok.svg"
+                width="20"
+                alt="tiktok"
+              />
+            </a>
+          </div>
+        </div>
+      </nav>
+      <!-- /NAVBAR -->
+
+      <main class="mt-4 mb-5">
+        <!-- HERO / INTRO -->
+        <section class="hero mb-4" aria-labelledby="hero-title">
+          <div class="row align-items-center">
+            <div class="col-12 col-md-7">
+              <h1 id="hero-title" class="h3 mb-2">
+                <span class="brand-mark">Encanto de Cerezo S&A</span>
+              </h1>
+              <p class="text-muted mb-3">
+                Tienda especializada en perfumes seleccionados para cada estilo
+                y ocasión. Atención personalizada y productos de calidad para
+                transformar momentos cotidianos.
+              </p>
+
+              <div class="d-flex gap-2">
+                <a href="catalogo.html" class="btn btn-outline-dark"
+                  >Ver productos</a
+                >
+                <a href="contacto.html" class="btn btn-primary">Contáctanos</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- MISION / VISION / VALORES -->
+        <section class="valores mb-4" aria-labelledby="mv-title">
+          <h2 id="mv-title" class="h5 section-title mb-3">
+            Misión, Visión y Valores
+          </h2>
+
+          <div class="row parrafos-valores g-3">
+            <div class="col-12 col-md-3">
+              <div class="p-3 h-100 rounded shadow-sm bg-white">
+                <h6 class="fw-bold mb-2">Misión</h6>
+                <p class="mb-0 small text-muted">
+                  ofrecer fragancias únicas y productos excepcionales que
+                  transformen lo cotidiano en momentos especiales.
+                </p>
+              </div>
+            </div>
+
+            <div class="col-12 col-md-3">
+              <div class="p-3 h-100 rounded shadow-sm bg-white">
+                <h6 class="fw-bold mb-2">Visión</h6>
+                <p class="mb-0 small text-muted">
+                  Ser la tienda de referencia en Costa Rica para quienes buscan
+                  perfumes con personalidad, ampliando nuestro catálogo y
+                  presencia local.
+                </p>
+              </div>
+            </div>
+
+            <div class="col-12 col-md-3">
+              <div class="p-3 h-100 rounded shadow-sm bg-white">
+                <h6 class="fw-bold mb-2">Valores</h6>
+                <ul class="small mb-0 text-muted">
+                  <li>Calidad</li>
+                  <li>Transparencia</li>
+                  <li>Cercanía con el cliente</li>
+                  <li>Compromiso</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- HISTORIA / NUESTRO CAMINO -->
+        <section class="mb-4 camino" aria-labelledby="hist-title">
+          <h2 id="hist-title" class="h5 section-title mb-3">
+            Nuestra historia
+          </h2>
+
+          <div class="row g-3 align-items-center">
+            <div class="col-12 col-md-7">
+              <p class="text-muted">
+                Encanto de Cerezo nació de un sueño familiar: acercar fragancias
+                de calidad al público costarricense. Comenzamos como un
+                emprendimiento pequeño, siempre manteniendo la atención
+                personalizada como nuestro sello.
+              </p>
+
+              <p class="text-muted">
+                Seleccionamos productos con criterios de calidad y trabajamos
+                con proveedores confiables para que cada experiencia de compra
+                sea memorable.
+              </p>
+
+              <a href="catalogo.html" class="btn btn-outline-dark mt-2"
+                >Explorar nuestro catálogo</a
+              >
+            </div>
+          </div>
+        </section>
+
+        <!-- CREADOR / INFORMACIÓN DEL AUTOR -->
+        <section class="mb-5 creador" aria-labelledby="creator-title">
+          <h2 id="creator-title" class="h5 section-title mb-3">
+            Sobre el creador de la página
+          </h2>
+
+          <div class="card shadow-sm p-3">
+            <div class="row align-items-center">
+              <div class="col-12 col-md-2 text-center">
+                <img
+                  src="img/ui/creador.png"
+                  alt="Foto del creador"
+                  class="img-fluid rounded-circle"
+                  style="width: 96px; height: 96px; object-fit: cover"
+                />
+              </div>
+
+              <div class="col-12 col-md-7">
+                <h6 class="mb-0">Axel Leitón - 402520092</h6>
+                <small class="text-muted d-block mb-2"
+                  >Desarrollador / Diseñador Web — Universidad Técnica
+                  Nacional</small
+                >
+
+                <p class="small text-muted mb-1">
+                  Estudiante de Ingeniería en Software. Proyecto desarrollado
+                  como parte de la asignatura Diseño de Aplicaciones Web
+                  (ISW-512).
+                </p>
+
+                <p class="small mb-0">
+                  <strong>Contacto:</strong>
+                  <a href="mailto:axeldlc@hotmail.com" class="ms-1"
+                    >axeldlc@hotmail.com</a
+                  >
+                </p>
+              </div>
+
+              <div class="col-12 col-md-3 text-md-end mt-3 mt-md-0">
+                <!-- enlaces del creador: CV, GitHub, Canva (ajustar) -->
+                <!-- <a href="#" class="btn btn-outline-dark btn-sm mb-2 d-block"
+                  >Ver CV</a
+                > -->
+                <a href="#" class="btn btn-primary btn-sm d-block"
+                  >Proyecto en GitHub</a
+                >
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- FOOTER  -->
+      <footer class="site-footer text-dark pt-5">
+        <div class="container">
+          <div class="row gy-4">
+            <div class="col-12 col-md-4">
+              <a
+                class="navbar-brand text-danger d-inline-block mb-2 fw-bold"
+                href="index.html"
+              >
+                Encanto de Cerezo S&A
+              </a>
+              <p class="small text-muted">
+                Perfumes originales • Atención personalizada • Envíos a todo el
+                país.
+              </p>
+            </div>
+
+            <div class="col-6 col-md-2">
+              <h6 class="text-danger fw-bold">Tienda</h6>
+              <ul class="list-unstyled small">
+                <li>
+                  <a href="catalogo.html" class="footer-link">Perfumes</a>
+                </li>
+                <li>
+                  <a href="contacto.html" class="footer-link">Contacto</a>
+                </li>
+                <li><a href="acerca.html" class="footer-link">Acerca de</a></li>
+              </ul>
+            </div>
+
+            <div class="col-12 col-md-6">
+              <h6 class="text-danger fw-bold">Contáctanos</h6>
+
+              <p class="small mb-1">
+                <i class="bi bi-geo-alt-fill me-2"></i>
+                Alajuela, Costa Rica
+              </p>
+              <p class="small mb-1">
+                <i class="bi bi-telephone me-2"></i>
+                <a href="tel:+50687633489" class="footer-link">+506 87633489</a>
+              </p>
+              <p class="small mb-3">
+                <i class="bi bi-envelope me-2"></i>
+                <a href="mailto:acordero9428@hotmail.com" class="footer-link"
+                  >acordero9428@hotmail.com</a
+                >
+              </p>
+            </div>
+          </div>
+
+          <hr class="mt-4 border-secondary" />
+
+          <div class="row align-items-center">
+            <div class="col-md-12 text-md-end small">
+              Diseñado por <a href="#" class="footer-link">Acxel Leiton</a>
+            </div>
+          </div>
+        </div>
+      </footer>
+
+      <!-- /FOOTER -->
+    </div>
+
+    <!-- JS -->
+    <script src="assets/libs/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

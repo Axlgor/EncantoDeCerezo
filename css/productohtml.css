@@ -1,0 +1,41 @@
+.prod-card {
+  background-color: rgb(253, 218, 248);
+  border: solid 2px pink;
+}
+
+.perfume-body {
+  height: 600px;
+}
+
+.perfume-nombre {
+  max-width: 100%;
+  padding: 2px;
+  text-align: center;
+}
+
+.perfume-clasi {
+  margin-bottom: 50px;
+}
+
+.perfume-precio {
+  padding-bottom: 50px;
+  font-size: 30px;
+}
+
+.perfume-desc {
+  font-size: large;
+  width: 75%;
+  text-align: center;
+  justify-self: center;
+  align-self: center;
+  height: fit-content;
+  margin-bottom: 50px;
+  font-family: cursive;
+  color: #8f4c00;
+  background-color: #fffcfc67;
+  border: double #944f00;
+}
+
+.botones {
+  justify-content: center;
+}

@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contacto - Encanto de Cerezo</title>
+
+    <!-- Bootstrap local -->
+    <link rel="stylesheet" href="assets/libs/bootstrap/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/default.css" />
+    <link rel="stylesheet" href="css/contacto.css" />
+  </head>
+
+  <body>
+    <div class="container mt-5">
+      <!-- inicio Navbar -->
+      <nav
+        class="navbar navbar-expand-lg navbar-light"
+        style="background-color: #f4d2f7"
+      >
+        <div class="container-fluid">
+          <a
+            class="navbar-brand"
+            style="
+              color: #fca1d0;
+              font-weight: bold;
+              font-family: cursive;
+              text-align: center;
+            "
+            href="index.html"
+            >Encanto de Cerezo <br />
+            S & A</a
+          >
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="index.html"
+                  >Inicio</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="catalogo.html">Productos</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle"
+                  href="#"
+                  id="navbarDropdown"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  Contacto
+                </a>
+                <ul
+                  class="dropdown-menu"
+                  aria-labelledby="navbarDropdown"
+                  style="background-color: #f4d2f7"
+                >
+                  <li>
+                    <a class="dropdown-item" href="contacto.html">Email</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="ubicacion.html">Ubicación</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="acercade.html">Acerca de</a>
+              </li>
+            </ul>
+            <a href="#">
+              <img
+                class="d-none d-xl-block icon"
+                onclick="link('w')"
+                src="icons/whatsapp.svg"
+                width="20"
+                alt="WhatsApp"
+              />
+            </a>
+            <a href="#">
+              <img
+                class="d-none d-xl-block icon"
+                onclick="link('i')"
+                src="icons/instagram.svg"
+                width="20"
+                alt="instagram"
+              />
+            </a>
+            <a href="contacto.html">
+              <img
+                class="d-none d-xl-block icon"
+                src="icons/envelope.svg"
+                width="20"
+                alt="envelope"
+              />
+            </a>
+            <a href="#">
+              <img
+                class="d-none d-xl-block icon"
+                onclick="link('t')"
+                src="icons/tiktok.svg"
+                width="20"
+                alt="tiktok"
+              />
+            </a>
+          </div>
+        </div>
+      </nav>
+      <!--final Navbar -->
+
+      <!--    FORMULARIO EMAIL     -->
+      <section class="m-4 formulario">
+        <h2 class="text-center mb-3">Envíanos un Mensaje</h2>
+        <p class="text-center text-muted mb-3">
+          Completa el siguiente formulario y te responderemos lo antes posible.
+        </p>
+
+        <div class="row justify-content-center">
+          <div class="col-12 col-sm-10 col-md-8 col-lg-6">
+            <form
+              id="contact-form"
+              action="mailto:acordero9428@hotmail.com"
+              method="POST"
+              enctype="text/plain"
+              novalidate
+            >
+              <div class="mb-3">
+                <label for="fld-nombre" class="form-label"
+                  >Nombre completo</label
+                >
+                <input
+                  id="fld-nombre"
+                  name="Nombre"
+                  type="text"
+                  class="form-control"
+                  required
+                />
+              </div>
+
+              <div class="mb-3">
+                <label for="fld-correo" class="form-label">Email</label>
+                <input
+                  id="fld-correo"
+                  name="Correo"
+                  type="email"
+                  class="form-control"
+                  required
+                />
+              </div>
+
+              <div class="mb-3">
+                <label for="fld-nacimiento" class="form-label"
+                  >Fecha de nacimiento</label
+                >
+                <input
+                  id="fld-nacimiento"
+                  name="Nacimiento"
+                  type="date"
+                  class="form-control"
+                  required
+                />
+                <input id="fld-edad" name="Edad" type="hidden" value="" />
+                <div class="form-text">Edad calculada automáticamente</div>
+              </div>
+
+              <div class="mb-3">
+                <label for="fld-ingreso" class="form-label"
+                  >Rango de ingreso</label
+                >
+                <div class="d-flex align-items-center gap-3">
+                  <input
+                    id="fld-ingreso"
+                    name="Ingreso"
+                    type="range"
+                    class="form-range"
+                    min="0"
+                    max="2000000"
+                    step="500"
+                    value="0"
+                  />
+                  <div id="ingreso-display" class="fw-semibold">₡0</div>
+                </div>
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label d-block">Género</label>
+                <div class="form-check form-check-inline">
+                  <input
+                    class="form-check-input"
+                    type="radio"
+                    name="Genero"
+                    id="gen-m"
+                    value="Masculino"
+                    required
+                  />
+                  <label class="form-check-label" for="gen-m">Masculino</label>
+                </div>
+                <div class="form-check form-check-inline">
+                  <input
+                    class="form-check-input"
+                    type="radio"
+                    name="Genero"
+                    id="gen-f"
+                    value="Femenino"
+                    required
+                  />
+                  <label class="form-check-label" for="gen-f">Femenino</label>
+                </div>
+                <div class="form-check form-check-inline">
+                  <input
+                    class="form-check-input"
+                    type="radio"
+                    name="Genero"
+                    id="gen-o"
+                    value="Otro"
+                    required
+                  />
+                  <label class="form-check-label" for="gen-o">Otro</label>
+                </div>
+              </div>
+
+              <div class="mb-3">
+                <label for="fld-grado" class="form-label"
+                  >Grado académico (puede seleccionar varios)</label
+                >
+                <select
+                  id="fld-grado"
+                  name="Grado"
+                  class="form-select"
+                  multiple
+                  size="4"
+                  required
+                >
+                  <option value="Secundaria">Secundaria</option>
+                  <option value="Técnico">Técnico</option>
+                  <option value="Licenciatura">Licenciatura</option>
+                  <option value="Postgrado">Postgrado</option>
+                </select>
+                <div class="form-text">
+                  Mantén presionado Ctrl/Cmd para seleccionar más de uno.
+                </div>
+              </div>
+
+              <div class="mb-3">
+                <label for="fld-mensaje" class="form-label">Mensaje</label>
+                <textarea
+                  id="fld-mensaje"
+                  name="Mensaje"
+                  class="form-control"
+                  rows="5"
+                  required
+                ></textarea>
+              </div>
+
+              <div class="d-grid">
+                <button id="btn-enviar" type="submit" class="btn btn-dark">
+                  Enviar mensaje
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- Inicio footer -->
+
+      <footer class="site-footer text-dark pt-5">
+        <div class="container">
+          <div class="row gy-4">
+            <div class="col-12 col-md-4">
+              <a
+                class="navbar-brand text-danger d-inline-block mb-2 fw-bold"
+                href="index.html"
+              >
+                Encanto de Cerezo S&A
+              </a>
+              <p class="small text-muted">
+                Perfumes originales • Atención personalizada • Envíos a todo el
+                país.
+              </p>
+            </div>
+
+            <div class="col-6 col-md-2">
+              <h6 class="text-danger fw-bold">Tienda</h6>
+              <ul class="list-unstyled small">
+                <li>
+                  <a href="catalogo.html" class="footer-link">Perfumes</a>
+                </li>
+                <li>
+                  <a href="contacto.html" class="footer-link">Contacto</a>
+                </li>
+                <li>
+                  <a href="acercade.html" class="footer-link">Acerca de</a>
+                </li>
+              </ul>
+            </div>
+
+            <div class="col-12 col-md-6">
+              <h6 class="text-danger fw-bold">Contáctanos</h6>
+
+              <p class="small mb-1">
+                <i class="bi bi-geo-alt-fill me-2"></i>
+                Alajuela, Costa Rica
+              </p>
+              <p class="small mb-1">
+                <i class="bi bi-telephone me-2"></i>
+                <a href="tel:+50687633489" class="footer-link">+506 87633489</a>
+              </p>
+              <p class="small mb-3">
+                <i class="bi bi-envelope me-2"></i>
+                <a href="mailto:acordero9428@hotmail.com" class="footer-link"
+                  >acordero9428@hotmail.com</a
+                >
+              </p>
+            </div>
+          </div>
+
+          <hr class="mt-4 border-secondary" />
+
+          <div class="row align-items-center">
+            <div class="col-md-12 text-md-end small">
+              Diseñado por <a href="#" class="footer-link">Acxel Leiton</a>
+            </div>
+          </div>
+        </div>
+      </footer>
+
+      <!-- Final footer -->
+    </div>
+
+    <!-- js -->
+    <script src="assets/libs/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/contacto.js"></script>
+  </body>
+</html>

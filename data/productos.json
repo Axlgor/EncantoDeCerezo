@@ -1,0 +1,420 @@
+{
+  "perfumes": [
+    {
+      "clasificacion": "hombre",
+      "imagen": "img/productos/hombre/212MenNYC_CarolinaHerrera/1.png",
+      "nombre": "212 Men NYC Carolina Herrera",
+      "slug": "212MenNYC_CarolinaHerrera",
+      "precio": 55000.0,
+      "descripcion": "Frescura urbana con sofisticación atemporal. Salida: notas verdes, pomelo, bergamota, lavanda y petitgrain que despiertan los sentidos con energía."
+    },
+    {
+      "clasificacion": "hombre",
+      "imagen": "img/productos/hombre/9PMRevel/1.png",
+      "nombre": "9 PM Revel",
+      "slug": "9PMRevel",
+      "precio": 27000.0,
+      "descripcion": "Salida de piña jugosa, manzana Granny Smith y mandarina que despiertan los sentidos. Corazón de cedro, musgo de roble y vainilla que dan carácter y profundidad."
+    },
+    {
+      "clasificacion": "hombre",
+      "imagen": "img/productos/hombre/AnimaleForMen/1.png",
+      "nombre": "Animale For Men",
+      "slug": "AnimaleForMen",
+      "precio": 24000.0,
+      "descripcion": " Salida: notas frescas y cítricas que despiertan los sentidos con vitalidad. Corazón: especias intensas y notas amaderadas que aportan carácter y masculinidad."
+    },
+    {
+      "clasificacion": "hombre",
+      "imagen": "img/productos/hombre/ArmafClubdeNuitIntenseMan/1.png",
+      "nombre": "Armaf Club de Nuit Intense Man",
+      "slug": "ArmafClubdeNuitIntenseMan",
+      "precio": 24000.0,
+      "descripcion": "Elegancia audaz con una estela inolvidable. Salida: notas cítricas de limón, piña, bergamota, grosella negra y manzana que despiertan con energía."
+    },
+    {
+      "clasificacion": "hombre",
+      "imagen": "img/productos/hombre/BadBoy_CarolinaHerrera/1.png",
+      "nombre": "Bad Boy Carolina Herrera",
+      "slug": "BadBoy_CarolinaHerrera",
+      "precio": 60000.0,
+      "descripcion": "“Dualidad perfecta entre fuerza y sensibilidad. Salida: pimienta negra, pimienta blanca y bergamota que impactan con energía."
+    },
+    {
+      "clasificacion": "hombre",
+      "imagen": "img/productos/hombre/Bhara_King/1.png",
+      "nombre": "Bhara King",
+      "slug": "Bhara_King",
+      "precio": 38000.0,
+      "descripcion": "Poder, misterio y presencia en cada nota. Con la intensidad de las maderas, el fuego de las especias y la calidez de lo oriental"
+    },
+    {
+      "clasificacion": "hombre",
+      "imagen": "img/productos/hombre/CalvinKleinCKBe/1.png",
+      "nombre": "Calvin Klein CK Be",
+      "slug": "CalvinKleinCKBe",
+      "precio": 27000.0,
+      "descripcion": "Sutil, libre, auténtico. Notas de salida frescas de bergamota, lavanda y menta que despiertan suavemente."
+    },
+    {
+      "clasificacion": "hombre",
+      "imagen": "img/productos/hombre/CKIN2UforHimCalvinKlein/1.png",
+      "nombre": "CK IN2U for Him Calvin Klein",
+      "slug": "CKIN2UforHimCalvinKlein",
+      "precio": 24000.0,
+      "descripcion": "Frescura urbana y juvenil en cada nota. Salida: limón, hojas de tomate y bergamota que despiertan con un toque cítrico y verde."
+    },
+    {
+      "clasificacion": "hombre",
+      "imagen": "img/productos/hombre/DavidoffCoolWater/1.png",
+      "nombre": "Davidoff Cool Water",
+      "slug": "DavidoffCoolWater",
+      "precio": 24000.0,
+      "descripcion": "Frescura marina con elegancia atemporal. Salida: notas de agua de mar, lavanda, menta, notas verdes, romero, calone y cilantro que despiertan los sentidos con energía"
+    },
+    {
+      "clasificacion": "hombre",
+      "imagen": "img/productos/hombre/Emeer_Lattafa/1.png",
+      "nombre": "Emeer Lattafa",
+      "slug": "Emeer_Lattafa",
+      "precio": 32000.0,
+      "descripcion": "Como tú, mezcla de frescura y profundidad. Un inicio vibrante de limón, bergamota y enebro que despierta."
+    },
+    {
+      "clasificacion": "hombre",
+      "imagen": "img/productos/hombre/ErosFlameEDP_Versace/1.png",
+      "nombre": "Eros Flame EDP Versace",
+      "slug": "ErosFlameEDP_Versace",
+      "precio": 50000.0,
+      "descripcion": "“Pasión y energía en cada gota. Salida vibrante de limón, mandarina roja y pimienta negra que despiertan la fuerza interior."
+    },
+    {
+      "clasificacion": "hombre",
+      "imagen": "img/productos/hombre/Hayaati/1.png",
+      "nombre": "Hayaati",
+      "slug": "Hayaati",
+      "precio": 20000.0,
+      "descripcion": "Que este aroma te acompañe como una firma única: Salida de manzana verde y bergamota que despiertan los sentidos. "
+    },
+    {
+      "clasificacion": "hombre",
+      "imagen": "img/productos/hombre/InvictusVictoryEaudeParfumExtreme/1.png",
+      "nombre": "Invictus Victory Eau de Parfum Extreme",
+      "slug": "InvictusVictoryEaudeParfumExtreme",
+      "precio": 20000.0,
+      "descripcion": "Que este aroma te acompañe como una firma única: Salida de manzana verde y bergamota que despiertan los sentidos. "
+    },
+    {
+      "clasificacion": "hombre",
+      "imagen": "img/productos/hombre/Khamrah/1.png",
+      "nombre": "Khamrah",
+      "slug": "Khamrah",
+      "precio": 22000.0,
+      "descripcion": "Que cada nota te envuelva como un abrazo cálido: La chispa de la bergamota, canela y nuez moscada que despiertan. El corazón de dátiles, praliné y tuberosa que cautiva"
+    },
+    {
+      "clasificacion": "hombre",
+      "imagen": "img/productos/hombre/kitMoschinoToyBoy/1.png",
+      "nombre": "Kit Moschino Toy Boy",
+      "slug": "kitMoschinoToyBoy",
+      "precio": 45000.0,
+      "descripcion": " Audaz, elegante y con un toque irreverente. Salida: pimienta rosa, pera, elemi y bergamota que despiertan con frescura especiada"
+    },
+    {
+      "clasificacion": "hombre",
+      "imagen": "img/productos/hombre/kit_MontblancLegendRed/1.png",
+      "nombre": "Kit Montblanc Legend Red",
+      "slug": "kit_MontblancLegendRed",
+      "precio": 45000.0,
+      "descripcion": "Fuerza, pasión y elegancia, en su máxima expresión. Con notas cítricas que encienden, maderas nobles que dan carácter, y una intensidad que deja huella"
+    },
+    {
+      "clasificacion": "hombre",
+      "imagen": "img/productos/hombre/Man_HugoBoss/1.png",
+      "nombre": "Man Hugo Boss",
+      "slug": "Man_HugoBoss",
+      "precio": 38000.0,
+      "descripcion": "Libre, auténtico, tú. Con notas verdes que inspiran, un corazón fresco que impulsa, y un fondo amaderado que afirma tu esencia."
+    },
+    {
+      "clasificacion": "hombre",
+      "imagen": "img/productos/hombre/NáuticaClásica/1.png",
+      "nombre": "Náutica Clásica",
+      "slug": "NáuticaClásica",
+      "precio": 13000.0,
+      "descripcion": "Frescura marina en cada instante. Salida: notas acuáticas y cítricas que evocan la brisa del mar."
+    },
+    {
+      "clasificacion": "hombre",
+      "imagen": "img/productos/hombre/PoloRed_RalphLauren/1.png",
+      "nombre": "Polo Red Ralph Lauren",
+      "slug": "PoloRed_RalphLauren",
+      "precio": 55000.0,
+      "descripcion": "Como este aroma, tú eres energía, pasión y elegancia. Notas cítricas que despiertan, corazón especiado que cautiva, y un fondo amaderado que deja huella"
+    },
+    {
+      "clasificacion": "hombre",
+      "imagen": "img/productos/hombre/VersaceDylanBluePourHomme/1.png",
+      "nombre": "Versace Dylan Blue Pour Homme",
+      "slug": "VersaceDylanBluePourHomme",
+      "precio": 45000.0,
+      "descripcion": "Fuerza, estilo y misterio en cada nota. Salida vibrante de bergamota de Calabria, toronja y hojas de higuera que despiertan."
+    },
+    {
+      "clasificacion": "mujer",
+      "imagen": "img/productos/mujer/Ajwad_LattafaEDP/1.png",
+      "nombre": "Ajwad Lattafa EDP",
+      "slug": "Ajwad_LattafaEDP",
+      "precio": 23000.0,
+      "descripcion": " Una fragancia encantadora que combina dulzura frutal con una base cálida y envolvente, perfecta para destacar conelegancia."
+    },
+    {
+      "clasificacion": "mujer",
+      "imagen": "img/productos/mujer/ArmafClubdeNuitImperiale_EDP/1.png",
+      "nombre": "Armaf Club de Nuit Imperiale EDP",
+      "slug": "ArmafClubdeNuitImperiale_EDP",
+      "precio": 28000.0,
+      "descripcion": " Fragancia elegante y femenina con mezcla de frutas, flores y un fondo cálido y amaderado."
+    },
+    {
+      "clasificacion": "mujer",
+      "imagen": "img/productos/mujer/ArmafYumYum_EDP/1.png",
+      "nombre": "Armaf Yum Yum EDP",
+      "slug": "ArmafYumYum_EDP",
+      "precio": 37000.0,
+      "descripcion": "Una fragancia dulce y envolvente que combina frutas jugosas con un corazón floral y un fondo cálido y cremoso."
+    },
+    {
+      "clasificacion": "mujer",
+      "imagen": "img/productos/mujer/BadeeAlOudSublime_Lattafa/1.png",
+      "nombre": "Badee Al Oud Sublime Lattafa",
+      "slug": "BadeeAlOudSublime_Lattafa",
+      "precio": 25000.0,
+      "descripcion": " Fragancia unisex intensa y elegante con notas especiadas, oud y un fondo cálido de almizcle."
+    },
+    {
+      "clasificacion": "mujer",
+      "imagen": "img/productos/mujer/CKIN2UHer_CalvinKlein/1.png",
+      "nombre": "CK IN2U Her Calvin Klein",
+      "slug": "CKIN2UHer_CalvinKlein",
+      "precio": 23000.0,
+      "descripcion": "Fragancia fresca y juvenil con notas de pomelo, orquídea y vainilla."
+    },
+    {
+      "clasificacion": "mujer",
+      "imagen": "img/productos/mujer/CliniqueHappyforWomen_EaudeParfum/1.png",
+      "nombre": "Clinique Happy for Women Eau de Parfum",
+      "slug": "CliniqueHappyforWomen_EaudeParfum",
+      "precio": 25000.0,
+      "descripcion": " Una fragancia femenina fresca y luminosa que combina notas cítricas y florales con un fondo suave y cálido, evocando una sensación de alegría y bienestar."
+    },
+    {
+      "clasificacion": "mujer",
+      "imagen": "img/productos/mujer/Daisy_MarcJacobs/1.png",
+      "nombre": "Daisy Marc Jacobs",
+      "slug": "Daisy_MarcJacobs",
+      "precio": 47000.0,
+      "descripcion": " Una fragancia fresca, femenina y con espíritu juguetón que combina frutos rojos, flores delicadas y un fondo almizclado suave"
+    },
+    {
+      "clasificacion": "mujer",
+      "imagen": "img/productos/mujer/Eclaire_Lattafa/1.png",
+      "nombre": "Eclaire Lattafa",
+      "slug": "Eclaire_Lattafa",
+      "precio": 28000.0,
+      "descripcion": "Fragancia femenina dulce y floral con notas de frutas rojas, jazmín y un fondo cremoso de vainilla y almizcle."
+    },
+    {
+      "clasificacion": "mujer",
+      "imagen": "img/productos/mujer/Fantasy_BritneySpears/1.png",
+      "nombre": "Fantasy Britney Spears",
+      "slug": "Fantasy_BritneySpears",
+      "precio": 22000.0,
+      "descripcion": "Fragancia dulce y frutal con notas de kiwi, maracuyá, y flores suaves, con un toque cremoso de vainilla"
+    },
+    {
+      "clasificacion": "mujer",
+      "imagen": "img/productos/mujer/HalloweenBlossom_EaudeToilette/1.png",
+      "nombre": "Halloween Blossom Eau de Toilette",
+      "slug": "HalloweenBlossom_EaudeToilette",
+      "precio": 20000.0,
+      "descripcion": " Fragancia fresca y floral con notas frutales de mandarina y fresa, corazón de jazmín y flor de azahar, y fondo cálido de vainilla y almizcle."
+    },
+    {
+      "clasificacion": "mujer",
+      "imagen": "img/productos/mujer/HayaatiGoldElixir_Lattafa/1.png",
+      "nombre": "Hayaati Gold Elixir Lattafa",
+      "slug": "HayaatiGoldElixir_Lattafa",
+      "precio": 23000.0,
+      "descripcion": "Fragancia unisex fresca y especiada con notas cítricas, cuero, vainilla y ámbar."
+    },
+    {
+      "clasificacion": "mujer",
+      "imagen": "img/productos/mujer/Haya_Lattafa/1.png",
+      "nombre": "Haya Lattafa",
+      "slug": "Haya_Lattafa",
+      "precio": 23000.0,
+      "descripcion": " Fragancia femenina fresca y floral con notas cítricas, jazmín y un fondo suave de almizcle."
+    },
+    {
+      "clasificacion": "mujer",
+      "imagen": "img/productos/mujer/IslandBliss_ArmafDelights/1.png",
+      "nombre": "Island Bliss Armaf Delights",
+      "slug": "IslandBliss_ArmafDelights",
+      "precio": 37000.0,
+      "descripcion": " Fragancia tropical y dulce con notas de cereza, flor de azahar y coco cremoso."
+    },
+    {
+      "clasificacion": "mujer",
+      "imagen": "img/productos/mujer/KitLEaudIsseypourFemme_IsseyMiyake/1.png",
+      "nombre": "Kit LEau dIssey pour Femme Issey Miyake",
+      "slug": "KitLEaudIsseypourFemme_IsseyMiyake",
+      "precio": 38000.0,
+      "descripcion": " Una fragancia limpia, acuática y floral que evoca la frescura del agua sobre la piel y la naturalidad femenina."
+    },
+    {
+      "clasificacion": "mujer",
+      "imagen": "img/productos/mujer/KitMoschino/1.png",
+      "nombre": "Kit Moschino",
+      "slug": "KitMoschino",
+      "precio": 47000.0,
+      "descripcion": "Un aroma dulce y juguetón que mezcla el encanto del chicle rosa con un toque moderno y femenino."
+    },
+    {
+      "clasificacion": "mujer",
+      "imagen": "img/productos/mujer/L'Imperatrice_Dolce&Gabbanna/1.png",
+      "nombre": "L'Imperatrice Dolce & Gabbana",
+      "slug": "L'Imperatrice_Dolce&Gabbanna",
+      "precio": 35000.0,
+      "descripcion": "Fragancia fresca y afrutada con notas de sandía, kiwi, jazmín y maderas suaves."
+    },
+    {
+      "clasificacion": "mujer",
+      "imagen": "img/productos/mujer/L.12.12Rose_Lacoste/1.png",
+      "nombre": "L.12.12 Rose Lacoste",
+      "slug": "L.12.12Rose_Lacoste",
+      "precio": 35000.0,
+      "descripcion": "Una fragancia femenina y radiante que mezcla frescura deportiva con elegancia floral afrutada."
+    },
+    {
+      "clasificacion": "mujer",
+      "imagen": "img/productos/mujer/LaVieEstBelle_Lancôme/1.png",
+      "nombre": "La Vie Est Belle Lancôme",
+      "slug": "LaVieEstBelle_Lancôme",
+      "precio": 67000.0,
+      "descripcion": "Una fragancia femenina y sofisticada que combina notas dulces y florales con un fondo cálido y envolvente, creando una experiencia olfativa única y elegante."
+    },
+    {
+      "clasificacion": "mujer",
+      "imagen": "img/productos/mujer/LightBlueForever_Dolce&Gabbana/1.png",
+      "nombre": "Light Blue Forever Dolce & Gabbana",
+      "slug": "LightBlueForever_Dolce&Gabbana",
+      "precio": 55000.0,
+      "descripcion": " Una fragancia luminosa que celebra el verano: cítricos vivaces, flores blancas radiantes y un fondo cálido que deja huella"
+    },
+    {
+      "clasificacion": "mujer",
+      "imagen": "img/productos/mujer/MayarCherryIntense_LattafaEPD/1.png",
+      "nombre": "Mayar Cherry Intense Lattafa EDP",
+      "slug": "MayarCherryIntense_LattafaEPD",
+      "precio": 24000.0,
+      "descripcion": "Una fragancia envolvente que combina la dulzura de la cereza con la calidez del cacao y la suavidad de la vainilla, creando una experiencia olfativa deliciosa y sofisticada."
+    },
+    {
+      "clasificacion": "mujer",
+      "imagen": "img/productos/mujer/MayarNaturalIntense_LattafaEDP/1.png",
+      "nombre": "Mayar Natural Intense Lattafa EDP",
+      "slug": "MayarNaturalIntense_LattafaEDP",
+      "precio": 23000.0,
+      "descripcion": "Una fragancia fresca y vibrante para mujer, que combina la dulzura frutal y acuática con un fondo cálido y suave, perfecta para el día a día en primavera y verano."
+    },
+    {
+      "clasificacion": "mujer",
+      "imagen": "img/productos/mujer/Mayar_Lattafa/1.png",
+      "nombre": "Mayar Lattafa",
+      "slug": "Mayar_Lattafa",
+      "precio": 27000.0,
+      "descripcion": "Una fragancia femenina que abre con frutas jugosas y hojas verdes, sigue con un ramo floral puro y se posa sobre un fondo cremoso y cálido."
+    },
+    {
+      "clasificacion": "mujer",
+      "imagen": "img/productos/mujer/NakedFantasy_BritneySpears/1.png",
+      "nombre": "Naked Fantasy Britney Spears",
+      "slug": "NakedFantasy_BritneySpears",
+      "precio": 25000.0,
+      "descripcion": " Fragancia fresca y dulce con notas de manzana, durazno, lirio y vainilla."
+    },
+    {
+      "clasificacion": "mujer",
+      "imagen": "img/productos/mujer/NobleBlush_LattafaEDP/1.png",
+      "nombre": "Noble Blush Lattafa EDP",
+      "slug": "NobleBlush_LattafaEDP",
+      "precio": 25000.0,
+      "descripcion": " Una fragancia dulce y envolvente que combina la suavidad de la rosa con notas cremosas y cálidas, creando una experiencia olfativa única y sofisticada."
+    },
+    {
+      "clasificacion": "mujer",
+      "imagen": "img/productos/mujer/NowWoman_Lataffa/1.png",
+      "nombre": "Now Woman Lattafa",
+      "slug": "NowWoman_Lataffa",
+      "precio": 23000.0,
+      "descripcion": " Fragancia femenina dulce y floral con notas de frutas rojas, jazmín y un fondo cálido de vainilla y almizcle."
+    },
+    {
+      "clasificacion": "mujer",
+      "imagen": "img/productos/mujer/TheScentofKarol_Metropolis/1.png",
+      "nombre": "The Scent of Karol Metropolis",
+      "slug": "TheScentofKarol_Metropolis",
+      "precio": 20000.0,
+      "descripcion": "Fragancia fresca y cálida que combina notas cítricas y frutales con un fondo amaderado y especiado"
+    },
+    {
+      "clasificacion": "mujer",
+      "imagen": "img/productos/mujer/TommyGirl_TommyHilfiger/1.png",
+      "nombre": "Tommy Girl Tommy Hilfiger",
+      "slug": "TommyGirl_TommyHilfiger",
+      "precio": 24000.0,
+      "descripcion": " Fragancia juvenil, fresca y llena de vitalidad, ideal para el día a día."
+    },
+    {
+      "clasificacion": "mujer",
+      "imagen": "img/productos/mujer/TousGemsPower_EaudeToilette/1.png",
+      "nombre": "Tous Gems Power Eau de Toilette",
+      "slug": "TousGemsPower_EaudeToilette",
+      "precio": 24000.0,
+      "descripcion": "Fragancia fresca y femenina con salida cítrica y afrutada, corazón floral y fondo cálido y amaderado."
+    },
+    {
+      "clasificacion": "mujer",
+      "imagen": "img/productos/mujer/VersaceBrightCrystal/1.png",
+      "nombre": "Versace Bright Crystal",
+      "slug": "VersaceBrightCrystal",
+      "precio": 47000.0,
+      "descripcion": "Un aroma luminoso y femenino que evoca frescura de jardín en primavera: frutas chispeantes, flores delicadas y un fondo limpio que acaricia la piel"
+    },
+    {
+      "clasificacion": "mujer",
+      "imagen": "img/productos/mujer/YaraCandy_Lattafa/1.png",
+      "nombre": "Yara Candy Lattafa",
+      "slug": "YaraCandy_Lattafa",
+      "precio": 25000.0,
+      "descripcion": " Fragancia dulce y afrutada con notas de mandarina, caramelo de fresa y vainilla cremosa."
+    },
+    {
+      "clasificacion": "mujer",
+      "imagen": "img/productos/mujer/YaraTous_LattafaEDP/1.png",
+      "nombre": "Yara Tous Lattafa EDP",
+      "slug": "YaraTous_LattafaEDP",
+      "precio": 21000.0,
+      "descripcion": " Un viaje olfativo al trópico: mango maduro, coco cremoso y maracuyá evocan una brisa de verano que evoluciona hacia flores luminosas y una base cálida que abraza con elegancia."
+    },
+    {
+      "clasificacion": "mujer",
+      "imagen": "img/productos/mujer/Yara_LataffaEPD/1.png",
+      "nombre": "Yara Lattafa EDP",
+      "slug": "Yara_LataffaEPD",
+      "precio": 20000.0,
+      "descripcion": " Una fragancia femenina dulce y cautivadora, que evoca frutas tropicales y vainilla cremosa con un fondo suave amaderado"
+    }
+  ]
+}

@@ -1,0 +1,419 @@
+body {
+  background-image: url(/img/ui/FondoTotal.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: repeat-x;
+  background-attachment: fixed; /* opcional */
+}
+
+/* inicio navbar */
+
+#navbarSupportedContent a {
+  color: #8f4c00;
+  padding-right: 25px;
+  font-weight: bold;
+  font-family: "Playfair Display", serif;
+}
+
+.navbar-brand {
+  padding-right: 100px;
+}
+
+input[type="search"] {
+  background-color: #f3e0f5;
+}
+
+.icon {
+  margin: 10px;
+}
+
+/* final Navbar */
+
+/* Inicio Carousel */
+
+#carouselItemCap {
+  color: #8f4c00;
+  font-family: cursive;
+  font-size: 60px;
+}
+
+#carouselItemCap2 {
+  background-color: rgba(255, 206, 248, 0.8);
+  color: #4b3222;
+  border-radius: 10px;
+  font-size: 60px;
+  font-family: "Brush Script MT", cursive;
+}
+
+#carouselItemCap3 {
+  background-color: rgba(59, 59, 59, 0.8);
+  color: #ffffff;
+  border-radius: 10px;
+  font-size: 60px;
+  font-family: "Brush Script MT", cursive;
+}
+
+#carouselItemDesc {
+  color: #8f4c00;
+  font-family: cursive;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+@media screen and (max-width: 1200px) {
+  #carouselItemCap {
+    font-size: 30px;
+    margin-top: -100px;
+    font-weight: bold;
+    width: auto;
+    padding: 50px;
+  }
+
+  #carouselItemDesc {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  #carouselItemCap {
+    font-size: 20px;
+    margin-top: -100px;
+    font-weight: bold;
+    width: auto;
+    padding: 50px;
+  }
+
+  #carouselItemCap2 {
+    font-size: 30px;
+  }
+
+  #carouselItemCap3 {
+    font-size: 30px;
+  }
+}
+
+/* Final Carousel */
+
+/* Inicio sección productos */
+
+.productos {
+  background-color: rgba(255, 230, 255, 0.747);
+}
+
+.productos-title {
+  color: rgb(253, 176, 227);
+  text-align: center;
+  padding-top: 10px;
+  border-bottom: 20px double;
+  border-color: white;
+}
+
+.productos-title h2 {
+  background-color: rgb(255, 236, 252);
+  width: 30%;
+  margin: auto;
+  border-radius: 20px;
+  border: solid 2px rgb(253, 176, 227);
+  font-family: cursive;
+}
+
+.productos-description {
+  color: #8f4c00;
+  font-family: "Playfair Display", serif;
+  width: 40%;
+  margin: auto;
+  padding: 10px;
+}
+
+.btn-filtros {
+  padding-top: 30px;
+  justify-content: center;
+  align-items: center;
+  justify-items: center;
+  width: 30%;
+  margin: auto;
+  text-align: center;
+  font-size: 15px;
+  font-family: "Playfair Display", serif;
+  gap: 2px;
+}
+
+.btn-filtro {
+  background-color: rgb(253, 218, 248);
+  margin: 2px;
+  border: solid 2px rgb(253, 176, 227);
+  border-radius: 10px;
+}
+
+.perfume-card {
+  background-color: #ffb7b7a1;
+  margin: 5px;
+  border: double 10px;
+  max-width: 100%;
+  height: 650px;
+}
+
+.img-perfume {
+  max-width: 100%;
+  height: auto;
+}
+
+.perfume-nombre {
+  font-family: "Playfair Display", serif;
+  color: black;
+  border: outset 2px pink;
+  border-radius: 10px;
+  background-color: rgb(255, 255, 255);
+}
+
+.perfume-precio {
+  color: green;
+  font-weight: bold;
+}
+
+.perfume-desc {
+  font-size: small;
+  font-family: "Playfair Display", serif;
+  max-width: 100%;
+  padding: 2px;
+}
+
+.btn-ver {
+  background-color: pink;
+  border: 2px outset white;
+  border-radius: 10px;
+  color: #4b3222;
+  font-family: "Playfair Display", serif;
+}
+
+.btn-todo {
+  background-color: #4b3222;
+  border: 2px outset white;
+  border-radius: 10px;
+  color: #ffffff;
+  font-size: 20px;
+  font-family: "Playfair Display", serif;
+}
+
+/* media */
+
+@media screen and (max-width: 1200px) {
+  .productos-title h2 {
+    width: 40%;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .productos-title h2 {
+    width: 60%;
+    font-size: 20px;
+  }
+
+  .productos-description {
+    font-size: 15px;
+  }
+
+  .perfume-card {
+    background-color: #ffb7b7a1;
+    border: double 10px;
+    width: 75%;
+    align-self: center;
+    justify-self: center;
+    height: 95%;
+  }
+  .img-perfume {
+    max-width: 100%;
+    height: 50%;
+  }
+}
+/* final sección productos */
+
+/* Inicio Historia */
+
+.historia {
+  background-color: rgb(253, 218, 248);
+  padding: 2.2rem 1rem;
+  border-radius: 14px;
+  color: #3e2a20;
+  margin: 10px;
+}
+
+.historia h2 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(28px, 4.5vw, 56px);
+  color: rgb(134, 65, 0);
+  background: linear-gradient(
+    90deg,
+    rgba(247, 156, 206, 0.28),
+    rgba(255, 230, 240, 0.12)
+  );
+  padding: 0.6rem 1rem;
+  border-radius: 10px;
+  display: inline-block;
+  margin-bottom: 1rem;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
+}
+
+.lateral {
+  font-size: 0.95rem;
+  margin: 0;
+  padding-top: 6px;
+}
+
+.lateral .card {
+  width: 100%;
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+@media (min-width: 768px) {
+  .lateral .card {
+    position: sticky;
+    top: 1rem;
+  }
+}
+
+.lateral .list-group-item {
+  background-color: rgba(255, 150, 167, 0.12);
+  border: 0;
+  font-family: "Cursive", sans-serif;
+  color: #4b3222;
+  transition: background-color 0.12s ease, transform 0.12s ease;
+}
+
+.lateral .list-group-item a {
+  color: inherit;
+  text-decoration: none;
+  display: block;
+  width: 100%;
+  padding: 0.45rem 0.5rem;
+}
+
+.lateral .list-group-item:hover {
+  background-color: rgba(255, 150, 167, 0.22);
+  transform: translateX(6px);
+}
+
+.parrafos-historia {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: flex-start;
+  justify-content: center;
+  margin-top: 0.6rem;
+}
+
+.parrafos-historia p {
+  background: linear-gradient(
+    180deg,
+    rgba(247, 156, 206, 0.473),
+    rgba(255, 255, 255, 0.774)
+  );
+  border: 1px solid rgba(177, 177, 177, 0.12);
+  font-family: "Playfair Display", serif;
+  color: #4b3222;
+  padding: 18px 22px;
+  border-radius: 14px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.04);
+  line-height: 1.35;
+  flex: 1 1 260px;
+  min-width: 220px;
+  max-width: 420px;
+  text-align: left;
+}
+
+.parrafos-historia p.emprendimiento {
+  flex-basis: 100%;
+  max-width: 100%;
+  text-align: center;
+  font-weight: 600;
+  background: linear-gradient(
+    180deg,
+    rgba(247, 156, 206, 0.473),
+    rgba(255, 255, 255, 0.774)
+  );
+  border-radius: 12px;
+}
+
+@media (min-width: 992px) {
+  .parrafos-historia p {
+    font-size: 1.05rem;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .historia {
+    padding: 1rem 0.6rem;
+  }
+
+  .parrafos-historia {
+    gap: 0.8rem;
+  }
+
+  .parrafos-historia p {
+    min-width: 100%;
+    max-width: 100%;
+    text-align: center;
+    padding: 14px 16px;
+  }
+
+  .lateral .list-group-item {
+    font-size: 0.95rem;
+    padding-left: 0.25rem;
+  }
+
+  .lateral {
+    justify-content: center;
+  }
+
+  .lateral .card {
+    max-width: 360px;
+    width: calc(100% - 2rem);
+  }
+}
+
+.parrafos-historia p {
+  transform: translateY(0);
+  transition: transform 0.24s ease, box-shadow 0.24s ease;
+}
+.parrafos-historia p:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.06);
+}
+
+.lateral li {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.lateral .card-header {
+  letter-spacing: 0.2px;
+}
+
+.lateral .list-group-item a:focus,
+.lateral .list-group-item a:active {
+  outline: 3px solid rgba(252, 161, 208, 0.25);
+  outline-offset: 2px;
+}
+
+/* Final historia */
+
+/* Inicio Footer */
+
+.site-footer {
+  background: rgba(255, 230, 255, 0.932);
+  color: #e9e9eb;
+  font-size: 0.95rem;
+  border: solid 2px;
+  margin-top: 10px;
+}
+
+.site-footer .footer-link {
+  color: var(--muted);
+  text-decoration: none;
+}
+.site-footer .footer-link:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+/* Final Footer */
